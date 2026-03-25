@@ -1,0 +1,85 @@
+@charset "utf-8";
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: #333;
+}
+ul,
+li {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+  display: block;
+}
+img {
+  border: 0;
+  vertical-align: middle;
+}
+/* 전체레이아웃 */
+.wrap {
+  width: 1200px;
+  background-color: aqua;
+  margin: 0 auto;
+}
+/* 상단 */
+.header {
+    
+  display: flex;
+  width: 100%;
+  height: 100px;
+  background-color: aquamarine;
+}
+/* 로고 */
+.logo {
+  width: 200px;
+  height: 100%;
+  background-color: rgb(63, 68, 68);
+  padding: 30px 10px;
+}
+.logo img {
+  width: 100%;
+}
+/* 메뉴영역 */
+.menu {width: 1000px;
+    position: relative;
+  background-color: bisque;
+}
+.navi {
+    position: absolute;
+  top: 25px;
+  right: 20px;
+  width: 500px;
+  display: flex;
+  background-color: pink;
+}
+.navi > li {
+  width: calc(100% / 4);
+  text-align: center;
+  position: relative;
+}
+.navi > li > a {
+  padding: 10px 0;
+}
+.navi > li:hover > a {
+  background-color: blueviolet;
+}
+/* 서브메뉴영역 */
+.submenu {
+  width: 100%;
+  position: absolute;
+  top: 42px;
+  left: 0;
+  display: none;
+  background-color: rgb(209, 152, 152);
+}
+.submenu > li {
+  padding: 10px 0;
+}
+.submenu > li:hover > a {
+  background-color: rgb(231, 151, 151);
+}
+.navi > li:hover .submenu {
+  display: block;
+}
