@@ -196,10 +196,22 @@ img {
   transform: translate(-50%, -25%);
   color: white;
   width: 100px;
-  background-color: rgba(163, 163, 163, 0.8);
-  text-align: center;
+background-color: rgba(185, 185, 185, 0.8);  text-align: center;
   padding: 10px;
 }
 .go a span:hover{
-   background-color: rgba(128, 128, 128, 0.8);
+  background-color: rgba(163, 163, 163, 0.8);
+}
+.footer{
+  width: 1200px;
+   background-color: rgb(1, 4, 185);
+  display: flex;
+  justify-content: space-between;
+}
+.footer-menu{
+  width: 1000px;
+}
+.footer-menu span{
+  width: 1200px;
+  background-color: aliceblue;
 }
